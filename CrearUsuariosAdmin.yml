@@ -7,14 +7,14 @@
           name: anna
           comment: Usuario anna admin
           group: wheel
-          password: 63d138636ad0a246ab76e2b8eddf9ffbed280677b2dc0657419e63fd9345a581dedefc55ed3edf94f6b7eccbaa09a4d65a91a2dccb77201582960f661f9b15a1
+          password: bb5b9707e249f1085d86a017ae0a355c9eaa44442ccd8dadc9e333c0198697c75d135cc16633fe04c9aa9baef814522f26da4d87be8f51d6dd4de7cfec07f31e
       
       - name: Crear usuario admin zoe
         user:
           name: zoe
           comment: Usuario zoe admin
           group: wheel
-          password: d25a6d203948b86c8d32838512f830656b7124a052a42e51cf9284d00b96da2daa552b753db3fa98c70373f9e5a98661889403f6bd012bf5926de6a06556998b
+          password: 110d3674591fd7bbdedfcad3498ae5147092038c95b2917744a3781cf1ec70e643883914da6ae979e96086c470de4aa93f712d3e8260fc2410945396201acb62
 
       - name: Crear usuario admin martin
         user:
