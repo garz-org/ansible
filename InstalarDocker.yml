@@ -25,3 +25,15 @@
           name: docker-ce
           state: present
           enabled: yes
+
+      - name: Añadir usuario anna al grupo docker
+        user:
+          name: anna
+          groups: docker
+          append: yes
+
+      - name: Añadir usuario zoe al grupo docker
+        user:
+          name: zoe
+          groups: docker
+          append: yes
