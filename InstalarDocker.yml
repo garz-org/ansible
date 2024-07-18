@@ -1,0 +1,27 @@
+---
+  - hosts: centos7
+    become: yes
+    tasks:
+      - name: Instalar paquetes necesarios
+        yum:
+          name:
+            - yum-utils
+            - device-mapper-persistent-data
+            - lvm2
+          state: present
+      
+      - name: Añadir repositorio docker
+        get_url:
+          url: https://download.docker.com/linux/centos/docker-ce.repo
+          dest: /etc/yum.repos.d/docer-ce.repo
+
+      - name: Instalar docker
+        package:
+          name: docker-ce
+          state: present
+
+      - name: Inicializar docker
+        service:
+          name: docker-ce
+          state: present
+          enabled: yes
