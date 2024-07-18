@@ -15,3 +15,10 @@
           comment: Usuario zoe admin
           group: wheel
           password: d25a6d203948b86c8d32838512f830656b7124a052a42e51cf9284d00b96da2daa552b753db3fa98c70373f9e5a98661889403f6bd012bf5926de6a06556998b
+
+      - name: Crear usuario admin martin
+        user:
+          name: martin
+          comment: Usuario martin admin
+          group: wheel
+          password: ce51abffcb2adec1f65d82fb2aa92d038ae9259d337e9954cd734ee7ddfeb25578abf6cee15e6151b4c89c8461cb64e73246bdcfb05c29e25ee43eb80c0900ee       
