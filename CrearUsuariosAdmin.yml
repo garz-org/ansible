@@ -1,0 +1,17 @@
+---
+  - hosts: centos7
+    become: yes
+    tasks:
+      - name: Crear usuario admin anna
+        user:
+          name: anna
+          comment: Usuario anna admin
+          group: wheel
+          password: 63d138636ad0a246ab76e2b8eddf9ffbed280677b2dc0657419e63fd9345a581dedefc55ed3edf94f6b7eccbaa09a4d65a91a2dccb77201582960f661f9b15a1
+      
+      - name: Crear usuario admin zoe
+        user:
+          name: zoe
+          comment: Usuario zoe admin
+          group: wheel
+          password: d25a6d203948b86c8d32838512f830656b7124a052a42e51cf9284d00b96da2daa552b753db3fa98c70373f9e5a98661889403f6bd012bf5926de6a06556998b
