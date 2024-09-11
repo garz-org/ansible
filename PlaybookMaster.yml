@@ -1,0 +1,26 @@
+---
+- name: Playbook master para ejecutar otros playbooks
+  hosts: centos7
+  gather_facts: false
+
+  tasks:
+    - name: Actualizar repositorios de centos
+      include: tareas/ActualizarRepos.yml
+
+    - name: Configurar SSH
+      include: tareas/ConfigurarSSH.yml
+
+    - name: Crear usuarios admin
+      include: tareas/CrearUsuariosAdmin.yml
+
+    - name: Instalar apache
+      include: tareas/InstalarApache.yml
+
+    - name: Instalar paquetes
+      include: tareas/InstalarPaquetes.yml
+
+    - name: Desinstalar docker si está instalado
+      include: tareas/EliminarDocker.yml
+      
+    - name: Instalar docker
+      include: tareas/InstalarDocker.yml
