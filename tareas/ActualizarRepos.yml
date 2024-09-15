@@ -1,21 +1,15 @@
 ---
-- name: Actualizar repositorios CentOS a Vault
-  hosts: centos7
-  become: true
-  tasks:
+- name: Reemplazar mirror.centos.org por vault.centos.org
+  command: sed -i 's/mirror.centos.org/vault.centos.org/g' /etc/yum.repos.d/*.repo
+  args:
+    warn: false
 
-    - name: Reemplazar mirror.centos.org por vault.centos.org
-      command: sed -i 's/mirror.centos.org/vault.centos.org/g' /etc/yum.repos.d/*.repo
-      args:
-        warn: false
+- name: Descomentar las líneas que comienzan con baseurl=http
+  command: sed -i 's/^#.*baseurl=http/baseurl=http/g' /etc/yum.repos.d/*.repo
+  args:
+    warn: false
 
-    - name: Descomentar las líneas que comienzan con baseurl=http
-      command: sed -i 's/^#.*baseurl=http/baseurl=http/g' /etc/yum.repos.d/*.repo
-      args:
-        warn: false
-
-    - name: Comentar las líneas que comienzan con mirrorlist=http
-      command: sed -i 's/^mirrorlist=http/#mirrorlist=http/g' /etc/yum.repos.d/*.repo
-      args:
-        warn: false
-
+- name: Comentar las líneas que comienzan con mirrorlist=http
+  command: sed -i 's/^mirrorlist=http/#mirrorlist=http/g' /etc/yum.repos.d/*.repo
+  args:
+    warn: false

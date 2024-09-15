@@ -1,11 +1,8 @@
 ---
-  - hosts: centos
-    become: yes
-    tasks:
-      - name: Instalar otros paquetes
-        yum:
-          name:
-            - vim
-            - git
-            - php
-          state: present
+- name: Instalar otros paquetes
+  yum:
+    name:
+      - vim
+      - git
+      - php
+    state: present

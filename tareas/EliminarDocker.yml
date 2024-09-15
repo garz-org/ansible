@@ -1,16 +1,13 @@
 ---
-  - hosts: centos7
-    become: yes
-    tasks:
-      - name: Eliminar docker si está instalado
-        yum:
-          name:
-            - docker
-            - docker-client
-            - docker-client-latest
-            - docker-common
-            - docker-latest
-            - docker-latest-logrotate
-            - docker-logrotate
-            - docker-engine
-          state: removed
+- name: Eliminar docker si está instalado
+  yum:
+    name:
+      - docker
+      - docker-client
+      - docker-client-latest
+      - docker-common
+      - docker-latest
+      - docker-latest-logrotate
+      - docker-logrotate
+      - docker-engine
+    state: removed
