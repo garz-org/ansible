@@ -38,3 +38,13 @@ Ansible · YAML · CentOS 7 · Docker · cron · Google Cloud Storage (`gsutil`)
 ## Proyecto PinEat
 
 [centOS7](https://github.com/garz-org/centOS7) · [docker](https://github.com/garz-org/docker) · [pineatDB](https://github.com/garz-org/pineatDB) · [frontend](https://github.com/garz-org/diseno-web) · [api-usuarios](https://github.com/garz-org/api-usuarios) · [api-posts](https://github.com/garz-org/api-posts) · [api-grupos](https://github.com/garz-org/api-grupos) · [backoffice](https://github.com/garz-org/backoffice)
+
+## Autores
+
+Proyecto del grupo **GARZ**, 3.º BH de la Escuela Superior de Informática (ESI, UTU), Uruguay, 2024.
+
+| Integrante | Rol | Trabajo principal |
+|---|---|---|
+| **Anna Mourelle** | Coordinadora (líder) | Infraestructura (Ansible, Docker), APIs, backoffice, frontend y base de datos |
+| **Zoé Cardoso** | Sub-coordinadora | Frontend |
+| **Gonzalo Gaite** | Miembro | Base de datos |
